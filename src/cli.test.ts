@@ -8,17 +8,17 @@ import {
 	vi,
 } from "vitest";
 
-import { cli } from "./cli.js";
+import { cli } from "./cli.ts";
 
 const mockPopulateAllContributorsForRepository = vi.fn();
 
-vi.mock("./index.js", () => ({
+vi.mock("./index.ts", () => ({
 	get populateAllContributorsForRepository() {
 		return mockPopulateAllContributorsForRepository;
 	},
 }));
 
-describe("cli", () => {
+describe(cli, () => {
 	let mockError: MockInstance<typeof console.error>;
 	let mockLog: MockInstance<typeof console.log>;
 

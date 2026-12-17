@@ -1,7 +1,7 @@
 import { parseStandardArgv } from "parse-standard-args";
 import { z } from "zod";
 
-import { populateAllContributorsForRepository } from "./index.js";
+import { populateAllContributorsForRepository } from "./index.ts";
 
 const settings = {
 	description:
