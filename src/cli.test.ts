@@ -139,4 +139,13 @@ describe(cli, () => {
 		expect(mockError.mock.calls).toEqual([["Oh no!"]]);
 		expect(process.exitCode).toBe(1);
 	});
+
+	it("prints the rejection and sets a failing exit code when a non-Error is thrown", async () => {
+		mockPopulateAllContributorsForRepository.mockRejectedValueOnce("Oh no!");
+
+		await cli(["--owner", "test-owner", "--repository", "test-repository"]);
+
+		expect(mockError.mock.calls).toEqual([["Oh no!"]]);
+		expect(process.exitCode).toBe(1);
+	});
 });
