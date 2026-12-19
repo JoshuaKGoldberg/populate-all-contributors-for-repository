@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.1.6...0.2.0) (2026-12-19)
+
+### Features
+
+- use parse-standard-args for CLI parsing ([#411](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/411)) ([55b0fd2](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/commit/55b0fd219a7cf577a15dc647633e39bd54737954)), closes [#410](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/410)
+
 ## [0.1.6](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.1.5...0.1.6) (2026-11-25)
 
 ### Bug Fixes
