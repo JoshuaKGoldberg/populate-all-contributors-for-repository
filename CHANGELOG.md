@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.2.0...0.2.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency parse-standard-args to ^0.7.0 ([#469](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/469)) ([ee4db45](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/commit/ee4db454305a3b9c9b298fd9bbe78025991c467c))
+
 ## [0.2.0](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.1.6...0.2.0) (2026-12-19)
 
 ### Features
