@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.2.1...0.3.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#472](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/472)) ([651134d](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/commit/651134d8e4b10f91ac5c8cac9c0cc1a06c54840c)), closes [#471](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/471), references [#423](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/issues/423)
+
 ## [0.2.1](https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository/compare/0.2.0...0.2.1) (2026-12-25)
 
 ### Bug Fixes
